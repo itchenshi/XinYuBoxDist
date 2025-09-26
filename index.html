@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>欣钰盒子 - 免费在线工具集合平台</title>
+  <meta name="description" content="欣钰盒子(XinyuBox)是一个免费的在线工具平台，提供图片水印、格式转换、PDF处理、证件照处理等实用工具，无需下载安装，即开即用，让您的工作更高效。">
+  <meta name="keywords" content="欣钰盒子,XinyuBox,在线工具,图片水印,格式转换,PDF工具,证件照,免费工具,实用工具,工具箱">
+  <meta name="author" content="XinyuBox Team">
+  <meta name="robots" content="index, follow">
+  
+  <!-- SEO优化标签 -->
+  <meta property="og:title" content="欣钰盒子 - 免费在线工具集合平台">
+  <meta property="og:description" content="欣钰盒子(XinyuBox)是一个免费的在线工具平台，提供图片水印、格式转换、PDF处理、证件照处理等实用工具，无需下载安装，即开即用，让您的工作更高效。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.xinyubox.com">
+  <meta property="og:site_name" content="欣钰盒子">
+  <meta property="og:locale" content="zh_CN">
+  
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="欣钰盒子 - 免费在线工具集合平台">
+  <meta name="twitter:description" content="欣钰盒子(XinyuBox)是一个免费的在线工具平台，提供图片水印、格式转换、PDF处理、证件照处理等实用工具，无需下载安装，即开即用，让您的工作更高效。">
+  
+  <meta name="theme-color" content="#3b82f6">
+  <meta name="application-name" content="欣钰盒子">
+  <meta name="apple-mobile-web-app-title" content="欣钰盒子">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  
+  <link rel="canonical" href="https://www.xinyubox.com">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  
+  <!-- 预加载字体 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- 样式预加载 -->
+  <style>
+    /* 加载动画 */
+    #loading {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      transition: opacity 0.5s ease-out;
+    }
+    
+    .loading-spinner {
+      width: 50px;
+      height: 50px;
+      border: 3px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50%;
+      border-top-color: #fff;
+      animation: spin 1s ease-in-out infinite;
+    }
+    
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+    
+    .loading-text {
+      color: white;
+      margin-top: 20px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 16px;
+    }
+    
+    /* 防止页面闪烁 */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background-color: #f8fafc;
+    }
+    
+    #app {
+      min-height: 100vh;
+    }
+  </style>
+  <script type="module" crossorigin src="/assets/index-72384f34.js"></script>
+  <link rel="stylesheet" href="/assets/index-cff66f51.css">
+</head>
+<body>
+  <!-- 加载动画 -->
+  <div id="loading">
+    <div style="text-align: center;">
+      <div class="loading-spinner"></div>
+      <div class="loading-text">加载中...</div>
+    </div>
+  </div>
+  
+  <!-- Vue应用挂载点 -->
+  <div id="app"></div>
+  
+  <!-- 主脚本 -->
+  
+  
+  <!-- 隐藏加载动画 -->
+  <script>
+    window.addEventListener('load', function() {
+      setTimeout(function() {
+        const loading = document.getElementById('loading');
+        if (loading) {
+          loading.style.opacity = '0';
+          setTimeout(function() {
+            loading.style.display = 'none';
+          }, 500);
+        }
+      }, 500);
+    });
+  </script>
+</body>
+</html>
